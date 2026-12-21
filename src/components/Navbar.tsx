@@ -21,10 +21,10 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const menuItems = [
+  const menuItems: { label: string; href: string; beta?: boolean }[] = [
     { label: "Início", href: "#inicio" },
     { label: "Soluções", href: "#solucoes" },
-    { label: "FlowOS", href: "#flowos" },
+    { label: "FlowOS", href: "#flowos", beta: true },
     { label: "Contato", href: "#contato" },
   ];
 
@@ -63,6 +63,11 @@ export default function Navbar() {
               className="text-xs font-semibold text-slate-400 hover:text-slate-100 transition-colors"
             >
               {item.label}
+              {item.beta && (
+                <span className="ml-1.5 align-middle px-1.5 py-0.5 text-[8px] font-bold tracking-widest uppercase rounded-full text-brand-blue bg-brand-blue/10 border border-brand-blue/30">
+                  Beta
+                </span>
+              )}
             </a>
           ))}
         </nav>
@@ -103,6 +108,11 @@ export default function Navbar() {
                   className="text-sm font-semibold text-slate-300 hover:text-slate-100"
                 >
                   {item.label}
+                  {item.beta && (
+                <span className="ml-1.5 align-middle px-1.5 py-0.5 text-[8px] font-bold tracking-widest uppercase rounded-full text-brand-blue bg-brand-blue/10 border border-brand-blue/30">
+                  Beta
+                </span>
+              )}
                 </a>
               ))}
             </nav>

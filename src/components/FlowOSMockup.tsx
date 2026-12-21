@@ -81,7 +81,7 @@ export default function FlowOSMockup() {
             <span className="w-2.5 h-2.5 rounded-full bg-brand-red/70" />
             <span className="w-2.5 h-2.5 rounded-full bg-amber-500/70" />
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/70" />
-            <span className="ml-4 font-mono tracking-wider font-semibold text-[10px] text-slate-500">FlowOS v1.4</span>
+            <span className="ml-4 font-mono tracking-wider font-semibold text-[10px] text-slate-500">FlowOS v1.4 · BETA</span>
           </div>
 
           <div className="flex items-center gap-1.5 px-3 py-1 bg-brand-deep/20 border border-brand-blue/10 rounded-full text-[10px] text-brand-blue font-semibold">
