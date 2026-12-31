@@ -318,8 +318,11 @@ export default function Home() {
             {/* Left Content Column */}
             <div className="col-span-1 lg:col-span-5 flex flex-col gap-6 text-left relative z-10">
               <span className="text-[10px] font-bold tracking-widest text-brand-blue uppercase">Plataforma Proprietária</span>
-              <h2 className="text-2xl md:text-4xl font-bold font-display text-slate-100 tracking-tight leading-[1.15]">
+              <h2 className="text-2xl md:text-4xl font-bold font-display text-slate-100 tracking-tight leading-[1.15] flex items-center gap-3 flex-wrap">
                 Apresentamos o FlowOS
+                <span className="text-[10px] md:text-xs font-bold tracking-widest uppercase px-2.5 py-1 rounded-full text-brand-blue bg-brand-blue/10 border border-brand-blue/30">
+                  Beta
+                </span>
               </h2>
               <p className="text-xs md:text-sm text-slate-400 leading-relaxed font-light">
                 Esqueça planilhas desorganizadas ou CRM genéricos que não compreendem a dinâmica de uma clínica. O <strong className="font-semibold text-slate-200">FlowOS</strong> é nossa infraestrutura de crescimento focada na jornada do paciente. 
@@ -332,16 +335,32 @@ export default function Home() {
               {/* Grid of highlights */}
               <div className="grid grid-cols-2 gap-4 mt-2">
                 {[
-                  { title: "CRM Odontológico", desc: "Pipeline moldado para tratamentos" },
+                  { title: "CRM Odontológico", desc: "Funil moldado para tratamentos" },
                   { title: "Monitoramento de SEO", desc: "Posição local no Google Maps" },
                   { title: "Integração com WhatsApp", desc: "Respostas por Agentes de IA" },
-                  { title: "Dashboard Dinâmico", desc: "Métricas de ROI em tempo real" }
+                  { title: "Painel Dinâmico", desc: "Métricas de ROI em tempo real" }
                 ].map((item) => (
                   <div key={item.title} className="p-3 rounded-xl bg-slate-950/40 border border-slate-900 flex flex-col gap-0.5">
                     <span className="text-xs font-bold text-slate-200">{item.title}</span>
                     <span className="text-[10px] text-slate-500">{item.desc}</span>
                   </div>
                 ))}
+              </div>
+
+              {/* Beta early access */}
+              <div className="mt-2 p-4 rounded-xl border border-brand-blue/20 bg-brand-deep/20 flex flex-col gap-3">
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  O FlowOS está em <strong className="font-semibold text-slate-100">beta fechado</strong>. Estamos selecionando um número limitado de clínicas para acesso antecipado, com implantação acompanhada pela nossa equipe.
+                </p>
+                <a
+                  href="https://wa.me/5521966052646?text=Olá!%20Gostaria%20de%20participar%20do%20beta%20do%20FlowOS%20na%20minha%20clínica."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="self-start px-4 py-2 rounded-lg bg-brand-blue hover:bg-brand-blue/90 text-xs font-bold text-white transition-all flex items-center gap-1.5 group"
+                >
+                  Quero participar do beta
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </a>
               </div>
             </div>
 
@@ -399,7 +418,7 @@ export default function Home() {
                   "Gestão Completa de Tráfego Pago (Google Ads)",
                   "Otimização Contínua de Campanhas",
                   "Site Premium de Alta Conversão Multi-páginas",
-                  "Pipeline e Integração FlowOS CRM",
+                  "Funil e Integração com o CRM FlowOS",
                   "Relatório de ROI de Especialidades",
                   "Suporte Dedicado via WhatsApp comercial"
                 ]}

@@ -34,7 +34,7 @@ export default function Footer() {
             <ul className="flex flex-col gap-2 text-xs text-slate-400">
               <li><a href="#inicio" className="hover:text-slate-100 transition-colors">Início</a></li>
               <li><a href="#solucoes" className="hover:text-slate-100 transition-colors">Soluções</a></li>
-              <li><a href="#flowos" className="hover:text-slate-100 transition-colors">FlowOS</a></li>
+              <li><a href="#flowos" className="hover:text-slate-100 transition-colors">FlowOS <span className="text-[9px] font-bold text-brand-blue uppercase tracking-widest">Beta</span></a></li>
               <li><a href="#score" className="hover:text-slate-100 transition-colors">Fluxo Score™</a></li>
             </ul>
           </div>
