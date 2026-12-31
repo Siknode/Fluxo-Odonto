@@ -335,10 +335,10 @@ export default function Home() {
               {/* Grid of highlights */}
               <div className="grid grid-cols-2 gap-4 mt-2">
                 {[
-                  { title: "CRM Odontológico", desc: "Pipeline moldado para tratamentos" },
+                  { title: "CRM Odontológico", desc: "Funil moldado para tratamentos" },
                   { title: "Monitoramento de SEO", desc: "Posição local no Google Maps" },
                   { title: "Integração com WhatsApp", desc: "Respostas por Agentes de IA" },
-                  { title: "Dashboard Dinâmico", desc: "Métricas de ROI em tempo real" }
+                  { title: "Painel Dinâmico", desc: "Métricas de ROI em tempo real" }
                 ].map((item) => (
                   <div key={item.title} className="p-3 rounded-xl bg-slate-950/40 border border-slate-900 flex flex-col gap-0.5">
                     <span className="text-xs font-bold text-slate-200">{item.title}</span>
@@ -418,7 +418,7 @@ export default function Home() {
                   "Gestão Completa de Tráfego Pago (Google Ads)",
                   "Otimização Contínua de Campanhas",
                   "Site Premium de Alta Conversão Multi-páginas",
-                  "Pipeline e Integração FlowOS CRM",
+                  "Funil e Integração com o CRM FlowOS",
                   "Relatório de ROI de Especialidades",
                   "Suporte Dedicado via WhatsApp comercial"
                 ]}

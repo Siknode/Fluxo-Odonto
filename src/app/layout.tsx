@@ -40,7 +40,7 @@ export const metadata: Metadata = {
         url: "/dashboard.png",
         width: 1200,
         height: 630,
-        alt: "FlowOS Dashboard Preview",
+        alt: "Prévia do painel do FlowOS",
       },
     ],
     locale: "pt_BR",

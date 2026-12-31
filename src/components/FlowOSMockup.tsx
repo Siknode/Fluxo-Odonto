@@ -91,7 +91,7 @@ export default function FlowOSMockup() {
 
           <div className="flex items-center gap-3">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-            <span className="text-[10px] text-slate-500 font-mono">LIVE SYNC</span>
+            <span className="text-[10px] text-slate-500 font-mono">SINCRONIZAÇÃO AO VIVO</span>
           </div>
         </div>
 
@@ -99,7 +99,7 @@ export default function FlowOSMockup() {
         <div className="flex-1 grid grid-cols-12 overflow-hidden bg-slate-950/20">
           {/* Sidebar */}
           <div className="col-span-3 border-r border-brand-blue/5 bg-slate-950/40 p-3 flex flex-col gap-1.5">
-            <div className="px-2 py-1.5 text-[9px] font-bold text-slate-500 uppercase tracking-widest">Workspace</div>
+            <div className="px-2 py-1.5 text-[9px] font-bold text-slate-500 uppercase tracking-widest">Área de Trabalho</div>
             <div className="flex items-center gap-2 px-2 py-1.5 rounded-md bg-brand-blue/10 border border-brand-blue/20 text-xs font-medium text-slate-200">
               <Sparkles className="w-3.5 h-3.5 text-brand-blue" />
               Painel de Crescimento
@@ -171,7 +171,7 @@ export default function FlowOSMockup() {
 
             {/* CRM Pipeline Showcase */}
             <div className="flex-1 flex flex-col gap-2">
-              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Pipeline de Leads (Fluxo CRM)</span>
+              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Funil de Leads (Fluxo CRM)</span>
               
               <div className="flex-1 grid grid-cols-3 gap-3">
                 {/* Column 1: Capturados */}
@@ -289,7 +289,7 @@ export default function FlowOSMockup() {
                 <span className="flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-brand-blue animate-ping" /> Recall (Reativação)</span>
                 <span className="flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-brand-red animate-ping" /> Triagem Crítica</span>
               </div>
-              <div className="font-mono text-[9px] text-brand-blue">AGENTS STATUS: 10/10 OPERACIONAL</div>
+              <div className="font-mono text-[9px] text-brand-blue">STATUS DOS AGENTES: 10/10 OPERACIONAIS</div>
             </div>
 
           </div>

@@ -89,7 +89,7 @@ export default function Navbar() {
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           className="md:hidden p-1.5 rounded-md text-slate-400 hover:text-slate-100 hover:bg-slate-900/40 border border-brand-blue/5"
-          aria-label="Toggle menu"
+          aria-label="Abrir ou fechar menu"
         >
           {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
